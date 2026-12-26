@@ -11,7 +11,7 @@ reqwest = { version = "0.13", default-features = false, features = ["json", "for
 tokio = { version = "1", features = ["fs", "rt", "time"] }
 zip = "9"
 # escape-html: chapters often use HTML entities (&nbsp;, &hellip;) that plain XML rejects.
-quick-xml = { version = "0.42", features = ["escape-html"] }
+quick-xml = { version = "0.43", features = ["escape-html"] }
 tempfile = "3"
 encoding_rs = "0.8"
 chardetng = "1"
